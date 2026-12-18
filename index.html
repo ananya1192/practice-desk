@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice Desk | Document Workspace</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="shell">
+  <aside>
+    <div class="brand">practice<span>.</span>desk</div>
+    <div class="workspace-label">WORKSPACE</div>
+    <nav class="nav">
+      <a class="active" href="#">▦ &nbsp; Overview</a>
+      <a href="#documents">▤ &nbsp; Documents</a>
+      <a href="#clients">♧ &nbsp; Clients</a>
+      <a href="#assistant">✧ &nbsp; AI Assistant</a>
+      <a href="#">⚙ &nbsp; Settings</a>
+    </nav>
+    <div class="side-note"><b>Practice workspace</b><br>Demo environment<br><br>Document intelligence at a glance.</div>
+  </aside>
+  <main>
+    <header><small>Workspace / <b id="activeClient">Juniper Transit</b></small><div class="user">AT</div></header>
+    <div class="content">
+      <div class="topline">
+        <div><h1>Good afternoon, Ananya 👋</h1><div class="sub">Here is what's happening in your practice today.</div></div>
+        <div class="selector">Client <select id="clientSelect"><option>Juniper Transit</option><option>Meridian Venue Works</option><option>Cedar Fulfilment</option></select></div>
+      </div>
+      <section class="stats">
+        <div class="card"><div class="stat-label">Total documents</div><div class="stat-value" id="totalCount">12</div><div class="stat-foot">Across selected workspace</div></div>
+        <div class="card"><div class="stat-label">Ready to review</div><div class="stat-value">09</div><div class="stat-foot">Indexed documents</div></div>
+        <div class="card"><div class="stat-label">Processing</div><div class="stat-value">02</div><div class="stat-foot">In the queue</div></div>
+        <div class="card"><div class="stat-label">Needs attention</div><div class="stat-value">01</div><div class="stat-foot">Review recommended</div></div>
+      </section>
+      <div class="grid">
+        <section class="card" id="documents">
+          <div class="card-head"><h2>Recent documents</h2><span class="muted">View all →</span></div>
+          <div class="upload">
+            <div class="symbol">⇧</div><b style="font-size:12px">Upload documents</b>
+            <p>Choose PDF, PNG or JPEG files to add to this workspace.</p>
+            <label for="fileInput"><span class="button-like"><button type="button">Choose files</button></span></label>
+            <input id="fileInput" type="file" accept=".pdf,.png,.jpg,.jpeg" multiple>
+            <div id="uploadMessage" class="muted" style="margin-top:10px"></div>
+          </div>
+          <div class="doc"><div class="file-icon">PDF</div><div class="doc-info"><div class="doc-name">01_steel_tax_invoice.pdf</div><div class="doc-meta">Juniper Transit · 2 pages</div></div><span class="status">Ready</span></div>
+          <div class="doc"><div class="file-icon">PDF</div><div class="doc-info"><div class="doc-name">02_timber_handwritten_scan.pdf</div><div class="doc-meta">Juniper Transit · 3 pages</div></div><span class="status pending">Processing</span></div>
+          <div class="doc"><div class="file-icon">PDF</div><div class="doc-info"><div class="doc-name">03_safety_footwear_invoice.pdf</div><div class="doc-meta">Juniper Transit · 1 page</div></div><span class="status">Ready</span></div>
+          <div class="doc"><div class="file-icon">PDF</div><div class="doc-info"><div class="doc-name">vendor_registration.pdf</div><div class="doc-meta">Juniper Transit · 4 pages</div></div><span class="status pending">Queued</span></div>
+        </section>
+        <section class="card" id="assistant">
+          <div class="card-head"><h2>Ask Practice AI</h2><span class="muted">Workspace assistant</span></div>
+          <div class="chatbox">
+            <div class="bubble">Hello! Ask a question about documents in your selected client workspace.</div>
+            <div id="chatOutput"></div>
+          </div>
+          <div class="chat-input"><input id="question" placeholder="Ask about an invoice or agreement..."><button id="askBtn">Ask</button></div>
+          <p class="muted" style="line-height:1.5">Demo assistant interface. Responses are illustrative and are not verified against uploaded documents.</p>
+        </section>
+      </div>
+      <section class="card" id="clients" style="margin-top:16px">
+        <div class="card-head"><h2>Client workspaces</h2><button class="secondary" id="addClient">+ Add client</button></div>
+        <div class="client-list" id="clientList">
+          <div class="client selected">Juniper Transit</div><div class="client">Meridian Venue Works</div><div class="client">Cedar Fulfilment</div>
+        </div>
+      </section>
+      <div class="footer">Practice Desk · Basic demonstration interface · Sample workspace data</div>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

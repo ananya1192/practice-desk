@@ -71,3 +71,6 @@ This project is currently a UI-only prototype.
 - Client switching changes the visible workspace label only.
 - No background job queue, retries, or deduplication.
 - No source citations, structured exports, or enforced access controls.
+
+## Live Link
+https://adorable-otter-b0329f.netlify.app
